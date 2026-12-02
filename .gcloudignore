@@ -1,0 +1,19 @@
+# Upload only what the function needs at runtime.
+# (The 2024 deploy uploaded a local .venv/ and .idea/ because this file was missing.)
+.gcloudignore
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+tests/
+ops/
+README.md
+requirements.in
+ruff.toml
+pytest.ini

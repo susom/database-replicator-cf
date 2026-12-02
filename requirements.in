@@ -1,0 +1,9 @@
+# Top-level dependencies. Compile the deployed, fully pinned requirements.txt with:
+#   uv pip compile requirements.in --python-version 3.14 \
+#     --python-platform x86_64-manylinux_2_28 --generate-hashes -o requirements.txt
+functions-framework==3.10.2
+# Pinned explicitly so the HTTP server is never older than the CVE fixes
+# (CVE-2024-6827 and CVE-2024-1135 were fixed in 22.0.0).
+gunicorn==27.0.1
+google-api-python-client==2.202.0
+google-auth==2.63.2
